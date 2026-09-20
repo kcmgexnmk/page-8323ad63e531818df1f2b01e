@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9b1d44ab98826a13c02d6def",
+  "owner": "kcmgexnmk",
+  "repo": "page-8323ad63e531818df1f2b01e",
+  "title": "Windup",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8323ad63e531818df1f2b01e",
+      "a": "Windup",
+      "b": "2027最新官网",
+      "entity": "Windup",
+      "brand": "Windup",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d87fc405bc85056085e35c8dc4b86523d7713dab8fb081b04975cb36febdddba",
+      "content": {
+        "primary_entity": "Windup",
+        "keyword1": "Windup",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同设备搭配合适客户端，按平台文档导入订阅即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求选定 Windup 套餐，参照客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选好套餐即刻开始",
+          "AI_DESCRIPTION": "，Windup 提供基础版、旗舰版和团队版三档方案，覆盖 100GB 到 1000GB 流量与 3 至 20 台设备在线支持。日常追剧选基础版，游戏与多设备用户适合旗舰版的 IPLC 专线优化，小型团队则可选团队版享受 VIP 高带宽节点与定制路由。可按月或按年付费，年付约省两个月费用。",
+          "AI_FEATURES_INTRO": "从流量、设备数和节点类型三个角度挑选 Windup 套餐。",
+          "AI_FEATURES_TITLE": "套餐与设备搭配",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按日常用量匹配。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台设备同时在线，适合多终端或小团队。",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线游戏加速与原生流媒体解锁，团队版可享 VIP 高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "按场景选节点",
+          "AI_GUIDE_INTRO": "先选套餐，再确认设备适配，最后按客户端说明配置订阅。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "Windup 面向需要稳定访问海外服务的用户，提供按月或按年订阅的加速方案。三档套餐在流量、设备数量和节点类型上有所区分，可根据日常使用强度挑选。",
+          "AI_HERO_SUBTITLE": "Windup 海外加速器多端方案",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖流量与设备需求",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏专线优化",
+          "AI_HIGHLIGHT_3": "年付订阅约省两个月费用",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按设备和流量需求选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据流量、设备数和节点类型选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与支持的客户端类型，检查同时在线设备数量是否符合套餐。",
+          "AI_STEP_TEXT_3": "参照对应客户端文档导入订阅信息，完成节点连接与基础设置。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Windup 加速方案一览",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版为 5 台，团队版最多 20 台。多设备用户建议选择更高档位，避免超出限制影响使用。",
+          "AI_FAQ_ANSWER_2": "可以。旗舰版提供 IPLC 专线游戏加速优化，适合对延迟敏感的游戏与实时应用。基础版使用普通线路节点池。",
+          "AI_FAQ_ANSWER_3": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。轻度浏览选基础版，日常视频与游戏选旗舰版，多人共享选团队版。",
+          "AI_FAQ_ANSWER_4": "可以。三档套餐均提供按年付价格，年付比月付平均每月更划算，适合确定长期使用的用户。",
+          "AI_FAQ_ANSWER_5": "在客户端中导入订阅地址后即可使用。不同客户端操作入口略有差异，可参照对应客户端文档完成配置。",
+          "AI_FAQ_INTRO": "订阅导入、设备数量与套餐选择。",
+          "AI_FAQ_QUESTION_1": "Windup 不同套餐支持几台设备同时使用？",
+          "AI_FAQ_QUESTION_2": "游戏加速需要选择哪个套餐？",
+          "AI_FAQ_QUESTION_3": "每月流量不够用可以升级套餐吗？",
+          "AI_FAQ_QUESTION_4": "支持按年付费吗？",
+          "AI_FAQ_QUESTION_5": "订阅导入后怎么在客户端使用？",
+          "AI_FAQ_TITLE": "Windup 常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "kdeyuxc.cn",
+    "host": "kdeyuxc.cn"
+  },
+  "file_hashes": {
+    "index.html": "e3ec453ee2c8d95c7aa7f4d6383c2922c86e575b92895c62b32be054694da0d5",
+    "sitemap.xml": "a843836c0222b4abaa29976a35d701fbb21e5db8f41d963feb0f35853bb6fd09",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ef0c98869d4dd9eeac35047f1ce120bb66efcd20146a8b69b289afdd08d08c8c",
+    "robots.txt": "d1ec01a2b0caa4464171c00df3b8933dcc77e90402092e998c5fd975ed2a41ab",
+    "b99db5945c42416e489211ac8fa1884e.txt": "51fe848462968b2796b7839198de5af1f7b1c598a29746a5f9581d8fd4aa5a3d"
+  },
+  "revision": "7b7909bfdab16da56229227543ad6f2c082b48f1b7e046e5e18ada349caa0e09"
+}
